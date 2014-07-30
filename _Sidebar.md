@@ -1,7 +1,7 @@
 ### English
-* [User](https://github.com/wallabag/wallabag/wiki/User)
-* [Developer](https://github.com/wallabag/wallabag/wiki/Developer)
+* [[User]]
+* [[Developer]]
 
 ### French
-* [Utilisateur](https://github.com/wallabag/wallabag/wiki/Utilisateur)
-* [Développeur](https://github.com/wallabag/wallabag/wiki/D%C3%A9veloppeur)
+* [[Utilisateur]]
+* [[Développeur]]
