@@ -9,3 +9,6 @@
 * [[Développeur]]
 * [[Designer]]
 * [[Traducteur]]
+
+## Misc
+* [[Tips and tools by contributors]]
