@@ -2,10 +2,10 @@
 * [[User]]
 * [[Developer]]
 * [[Designer]]
-* [[Translators]]
+* [[Translator]]
 
 ### French
 * [[Utilisateur]]
 * [[Développeur]]
 * [[Designer]]
-* [[Traducteurs]]
+* [[Traducteur]]
