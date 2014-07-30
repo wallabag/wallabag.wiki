@@ -1,0 +1,1 @@
+_Do you want to help us for writing documentation or fixing bugs? Thank you so much. Please read [CONTRIBUTING](https://github.com/wallabag/wallabag/blob/dev/CONTRIBUTING.md) and [GUIDELINES](https://github.com/wallabag/wallabag/blob/dev/GUIDELINES.md) files._
