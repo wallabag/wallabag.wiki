@@ -14,3 +14,10 @@
   * [Plugin for Leed RSS](https://github.com/ldleman/Leed-market/tree/master/intheleed)
   * [Plugin for YOURLS](https://github.com/jonrandoem/yourls-poche)
   * [wallabag on archlinux](https://aur.archlinux.org/packages/wallabag/)
+  * [eikek/sitebag](https://github.com/eikek/sitebag): Sitebag is a "read-it-later" REST server; a self-hostable web application to store web pages. Sitebag is compatible to wallabag.
+
+## Applications which integrate wallabag
+  * [YunoHost](https://yunohost.org): YunoHost is a server operating system aiming to make self-hosting accessible to everyone. It is based on Debian GNU/Linux and is fully compatible with it.
+  * [arkOS](https://arkos.io/): a project to help users self-host their websites, email, files and more.
+  * [FeedHQ](https://github.com/feedhq/feedhq): FeedHQ is a web-based feed reader.
+  * [al3x/sovereign](https://github.com/al3x/sovereign): a set of Ansible playbooks to build and maintain your own private cloud: email, calendar, contacts, file sync, IRC bouncer, VPN, and more.
