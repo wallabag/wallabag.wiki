@@ -3,5 +3,5 @@
 * [Developer](https://github.com/wallabag/wallabag/wiki/Developer)
 
 ### French
-* [Utilisateur](https://github.com/wallabag/wallabag/wiki/%5Bfr%5D-Utilisateurs)
+* [Utilisateur](https://github.com/wallabag/wallabag/wiki/Utilisateur)
 * [Développeur](https://github.com/wallabag/wallabag/wiki/D%C3%A9veloppeur)
