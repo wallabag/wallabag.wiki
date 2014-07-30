@@ -1,5 +1,3 @@
-#Tips and tools by contributors 
-
 ## Tips
   * [share on wallabag from Netvibes](http://blog.alteroot.org/articles/2013-09-30/share-on-poche-from-netvibes.html)
   * [installing wallabag on Uberspace (1)](http://classmplanet.de/poche-on-uberspace/)
