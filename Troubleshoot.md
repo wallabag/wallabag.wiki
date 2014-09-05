@@ -21,4 +21,4 @@ If the host is unreachable, your network must be blocking some websites (or mayb
 
 Finally, you can also install wget, do 
 `wget myURLIWantToSave`
-and open the saved page with a basic text editor (not emacs, I said basic). If all the content is present into the webpage, there is great chances something's wrong with wallabag and you just read all this text for nothing. Go and [open an issue](https://github.com/wallabag/wallabag/issues/new) now !
+and open the saved page with a basic text editor (not emacs, I said basic). If all the content is present into the webpage, there is great chances something's wrong with your wallabag installatin and you just read all this text for nothing. Go and [open an issue](https://github.com/wallabag/wallabag/issues/new) now !
