@@ -62,3 +62,4 @@ Some softwares which are compatible with wallabag:
 
 - wallabag API wrapper: a simple Java library for accessing the wallabag API. https://github.com/di72nn/wallabag-api-wrapper
 - wallabag-api: NPM package for wallabag api. https://github.com/Rurik19/wallabag-api
+- wallabag_api: Python API for wallabag https://github.com/foxmask/wallabag_api
