@@ -1,4 +1,4 @@
-We opened this wiki to list all the resources around the wallabag ecosystem. 
+We try to list all the resources around the wallabag ecosystem. Contact us if you want to be listed here. 
 
 ## Official 3rd applications
 
