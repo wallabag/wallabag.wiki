@@ -1,3 +1,0 @@
-_Do you want to help us for writing documentation or fixing bugs? Thank you so much. Please before read [CONTRIBUTING](https://github.com/wallabag/wallabag/blob/dev/CONTRIBUTING.md) and [GUIDELINES](https://github.com/wallabag/wallabag/blob/dev/GUIDELINES.md) files before._
-
-_Vous voulez nous aider à écrire de la documentation ou à corriger des bugs ? Merci beaucoup. Merci de bien vouloir lire les fichiers [CONTRIBUTING](https://github.com/wallabag/wallabag/blob/dev/CONTRIBUTING.md) et [GUIDELINES](https://github.com/wallabag/wallabag/blob/dev/GUIDELINES.md) avant._
