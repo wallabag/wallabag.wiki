@@ -4,7 +4,7 @@ Here are (almost) all the resources around the wallabag ecosystem. Contact us if
 
 ### Smartphones applications
 
-- Android: https://play.google.com/store/apps/details?id=fr.gaulupeau.apps.InThePoche&pli=1
+- Android: [Google Play](https://play.google.com/store/apps/details?id=fr.gaulupeau.apps.InThePoche&pli=1) or [F-Droid](https://f-droid.org/de/packages/fr.gaulupeau.apps.InThePoche/)
 - iOS: https://apps.apple.com/fr/app/wallabag-2-official/id1170800946?l=en&mt=8
 
 ### Browsers addons
