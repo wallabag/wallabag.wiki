@@ -23,6 +23,7 @@ Some softwares which are compatible with wallabag:
 - Leed https://github.com/LeedRSS/Leed
 - Communique (fork of FeedReader): https://github.com/Suzie97/Communique
 - Fiery Feeds (for iOS): https://apps.apple.com/us/app/fiery-feeds/id1158763303
+- Feedbin (for iOS): a french 🇫🇷 tutorial to integrate wallabag https://www.quent1.fr/2022/03/feedbin-partager-simplement-des-articles-vers-wallabag-pour-pouvoir-les-consulter-plus-tard/
 
 ## Ereaders
 
