@@ -50,6 +50,7 @@ Some softwares which are compatible with wallabag:
 - ttrss-to-wallabag-v2: a Tiny Tiny RSS plugin to post to a Wallabg v2 instance. https://github.com/joshp23/ttrss-to-wallabag-v2
 - wallabag-logseq: sync annotated wallabag articles to a markdown file, e.g. to import to logseq https://codeberg.org/strubbl/wallabag-logseq
 - wallabag_import_pocket_tags: commandline utility to copy tags from an export of Pocket articles to your Wallabag articles https://github.com/pbarry/wallabag_import_pocket_tags
+- wallabag plugin for shaarli (a bookmarks manager): https://github.com/shaarli/Shaarli/blob/master/plugins/wallabag/README.md
 
 ## Misc
 
