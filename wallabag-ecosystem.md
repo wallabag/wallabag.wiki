@@ -71,7 +71,12 @@ Some softwares which are compatible with wallabag:
 
 ## Development
 
-- wallabag API wrapper: a simple Java library for accessing the wallabag API. https://github.com/di72nn/wallabag-api-wrapper
-- wallabag-api: NPM package for wallabag api. https://github.com/Rurik19/wallabag-api
-- wallabag_api: Python API for wallabag https://github.com/foxmask/wallabag_api
-- wallabago: Golang API wrapper for wallabag https://github.com/Strubbl/wallabago
+API Docs: https://app.wallabag.it/api/doc/
+
+### API Wrappers
+| Name | Language | Last Updated |
+|------|----------|--------------|
+| [wallabag API wrapper](https://github.com/di72nn/wallabag-api-wrapper) | Java | 2020 |
+| [wallabag-api](https://github.com/Rurik19/wallabag-api) | JavaScript | 2018 |
+| [wallabago](https://github.com/Strubbl/wallabago) | Go | 2024 |
+| [wallabag-api](https://github.com/caspermeijn/wallabag-api) | Rust | 2023 |
