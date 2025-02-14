@@ -49,11 +49,11 @@ Some softwares which are compatible with wallabag:
 - Wallabot: This Python script is a Discord bot that extracts the title and saves a link to Wallabag from WSJ (Wall Street Journal) articles shared in a specified channel. https://github.com/FahadBinHussain/wallabot
 - slack-to-wallabag: a bridge between Slack and wallabag. https://github.com/clem/slack-to-wallabag
 - ttrss-to-wallabag-v2: a Tiny Tiny RSS plugin to post to a Wallabg v2 instance. https://github.com/joshp23/ttrss-to-wallabag-v2
-- wallabag-logseq: sync annotated wallabag articles to a markdown file, e.g. to import to logseq https://codeberg.org/strubbl/wallabag-logseq
+- wallabag-logseq: sync annotations from wallabag articles to a markdown file, e.g. to import to logseq https://codeberg.org/strubbl/wallabag-logseq
 - wallabag_import_pocket_tags: commandline utility to copy tags from an export of Pocket articles to your Wallabag articles https://github.com/pbarry/wallabag_import_pocket_tags
 - wallabag plugin for shaarli (a bookmarks manager): https://github.com/shaarli/Shaarli/blob/master/plugins/wallabag/README.md
 - Obsidian wallabag plugin: this plugin for [Obsidian](https://obsidian.md/) allows you to sync wallabag items into Obsidian notes in various ways. https://github.com/huseyz/obsidian-wallabag
-- CLI tool to sync annotated wallabag articles to logseq https://codeberg.org/strubbl/wallabag-logseq
+
 
 ## Misc
 
