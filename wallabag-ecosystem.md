@@ -82,3 +82,10 @@ API Docs: https://app.wallabag.it/api/doc/
 | [wallabag-api](https://github.com/Rurik19/wallabag-api) | JavaScript | 2018 |
 | [wallabago](https://github.com/Strubbl/wallabago) | Go | 2024 |
 | [wallabag-api](https://github.com/caspermeijn/wallabag-api) | Rust | 2023 |
+
+## Hosted Servers
+
+The community proposes hosted servers:
+
+- [Wallabag.it](https://www.wallabag.it/)
+- [CloudBreak](https://cloudbreak.app/wallabag?utm_medium=referral&utm_source=github&utm_content=wallabag-wiki-wallabag-ecosystem&rby=wallabag-wiki-wallabag-ecosystem)
