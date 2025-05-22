@@ -88,4 +88,5 @@ API Docs: https://app.wallabag.it/api/doc/
 The community proposes hosted servers:
 
 - [Wallabag.it](https://www.wallabag.it/)
+- [Elfhosted](https://store.elfhosted.com/product/wallabag/)
 - [CloudBreak](https://cloudbreak.app/wallabag?utm_medium=referral&utm_source=github&utm_content=wallabag-wiki-wallabag-ecosystem&rby=wallabag-wiki-wallabag-ecosystem)
