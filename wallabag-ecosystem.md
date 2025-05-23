@@ -85,7 +85,7 @@ API Docs: https://app.wallabag.it/api/doc/
 
 ## Hosted Servers
 
-The community proposes hosted servers:
+The community proposes hosted servers.  A hosted server is easier to access from outside a home network.  (Compare to hosting on a NAS.)
 
 - [Wallabag.it](https://www.wallabag.it/)
 - [PikaPods](https://www.pikapods.com/apps)
