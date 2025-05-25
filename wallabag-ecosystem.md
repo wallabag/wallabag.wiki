@@ -4,8 +4,8 @@ Here are (almost) all the resources around the wallabag ecosystem. Contact us if
 
 ### Smartphones applications
 
-- Android: [Google Play](https://play.google.com/store/apps/details?id=fr.gaulupeau.apps.InThePoche&pli=1) or [F-Droid](https://f-droid.org/de/packages/fr.gaulupeau.apps.InThePoche/)
-- iOS: https://apps.apple.com/fr/app/wallabag-2-official/id1170800946?l=en&mt=8
+- Android: [Google Play](https://play.google.com/store/apps/details?id=fr.gaulupeau.apps.InThePoche) or [F-Droid](https://f-droid.org/de/packages/fr.gaulupeau.apps.InThePoche/)
+- iOS: https://apps.apple.com/app/wallabag-2-official/id1170800946
 
 ### Browsers addons
 
@@ -53,7 +53,6 @@ Some softwares which are compatible with wallabag:
 - wallabag_import_pocket_tags: commandline utility to copy tags from an export of Pocket articles to your Wallabag articles https://github.com/pbarry/wallabag_import_pocket_tags
 - wallabag plugin for shaarli (a bookmarks manager): https://github.com/shaarli/Shaarli/blob/master/plugins/wallabag/README.md
 - Obsidian wallabag plugin: this plugin for [Obsidian](https://obsidian.md/) allows you to sync wallabag items into Obsidian notes in various ways. https://github.com/huseyz/obsidian-wallabag
-
 
 ## Misc
 
