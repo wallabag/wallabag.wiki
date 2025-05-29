@@ -64,6 +64,7 @@ Some softwares which are compatible with wallabag:
 - Plugin for wallabag: Try to guess creation date by using carbon date. https://github.com/nicosomb/wallabag-carbondate-bundle
 - wallabag-add-article: commandline utility to add an article to wallabag https://codeberg.org/strubbl/wallabag-add-article
 - wallabag-stats: draws charts for unread and total articles, and reading time of your wallabag https://codeberg.org/strubbl/wallabag-stats
+- Pocket to Wallabag Converter: convert your Pocket export to Wallabag-compatible format https://benjaminoakes.github.io/pocket-to-wallabag/
 
 ## UI 
 
