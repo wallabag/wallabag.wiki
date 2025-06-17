@@ -65,6 +65,7 @@ Some softwares which are compatible with wallabag:
 - wallabag-add-article: commandline utility to add an article to wallabag https://codeberg.org/strubbl/wallabag-add-article
 - wallabag-stats: draws charts for unread and total articles, and reading time of your wallabag https://codeberg.org/strubbl/wallabag-stats
 - Pocket to wallabag Converter: convert your Pocket export to Wallabag-compatible format https://benjaminoakes.github.io/pocket-to-wallabag/
+- Import your Pocket CSV to your wallabag instance https://codeberg.org/kepi/wallaback_pocket_csv_import
 
 ## UI 
 
