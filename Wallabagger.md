@@ -8,6 +8,7 @@
 By standard, the wallabagger add-on is just sending the article's URL wallabag, which doesn't help with the problems from above.
 
 But wallabagger is also able to grab the already received/generated/rendered content from your browser and sending this full content to the wallabag server. You just have to activate this in the settings of the add-on. You can do this as standard for all domains or you can define a list of domains to do that:
+
 ![grafik](https://github.com/user-attachments/assets/d7e4ca82-68fb-404d-825f-7d4efc323a93)
 
 ### Keyboard Shortcuts:
