@@ -93,7 +93,7 @@ The community proposes hosted servers.  A hosted server is easier to access from
 - [Elfhosted](https://store.elfhosted.com/product/wallabag/)
 - [CloudBreak](https://cloudbreak.app/wallabag?utm_medium=referral&utm_source=github&utm_content=wallabag-wiki-wallabag-ecosystem&rby=wallabag-wiki-wallabag-ecosystem)
 
-## List of public instances open for registration:
+## List of public instances open for registration
 
 | Instance        | URL                                        | Cost     | Wallabag Version | Allows registration? | Country | Notes                                        |
 |-----------------|--------------------------------------------|----------|------------------|----------------------|---------|----------------------------------------------|
