@@ -92,3 +92,15 @@ The community proposes hosted servers.  A hosted server is easier to access from
 - [PikaPods](https://www.pikapods.com/apps)
 - [Elfhosted](https://store.elfhosted.com/product/wallabag/)
 - [CloudBreak](https://cloudbreak.app/wallabag?utm_medium=referral&utm_source=github&utm_content=wallabag-wiki-wallabag-ecosystem&rby=wallabag-wiki-wallabag-ecosystem)
+
+## List of public instances open for registration:
+
+| Instance        | URL                                        | Cost     | Wallabag Version | Allows registration? | Country | Notes                                        |
+|-----------------|--------------------------------------------|----------|------------------|----------------------|---------|----------------------------------------------|
+| Wallabag.it     | https://app.wallabag.it/                   | €11/year | v2.6.14-dev      | True                 | France  | Official instance run by creator of wallabag |
+| BSD Cafe        | https://press.bsd.cafe                     | Free     | v2.6.14          | True                 | Italy   |                                              |
+| G3L             | https://bag.g3l.org                        | Free     | v2.4.2           | True                 | France  |                                              |
+| Ethibox         | https://ethibox.fr/wallabag                | Paid     |                  | True                 | France  |                                              |
+| Nomagic         | https://www.nomagic.uk/services/#ReadLater | Paid     |                  | True                 | UK      |                                              |
+| Chere De Prince | https://wallabag.cheredeprince.net/        | Free     | v2.6.9           | Unknown              | France  | Hosted on a homelab. Member of chatons.org   |
+
