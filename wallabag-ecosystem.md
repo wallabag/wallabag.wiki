@@ -11,7 +11,6 @@ Here are (almost) all the resources around the wallabag ecosystem. Contact us if
 
 - Firefox: https://addons.mozilla.org/firefox/addon/wallabagger/
 - Chrome: https://chrome.google.com/webstore/detail/wallabagger/gbmgphmejlcoihgedabhgjdkcahacjlj
-- ~~Opera: https://addons.opera.com/extensions/details/wallabagger/~~
 
 ## RSS / Atom readers
 
@@ -81,8 +80,8 @@ API Docs: https://app.wallabag.it/api/doc/
 |------|----------|--------------|
 | [wallabag API wrapper](https://github.com/di72nn/wallabag-api-wrapper) | Java | 2020 |
 | [wallabag-api](https://github.com/Rurik19/wallabag-api) | JavaScript | 2018 |
-| [wallabago](https://github.com/Strubbl/wallabago) | Go | 2024 |
-| [wallabag-api](https://github.com/caspermeijn/wallabag-api) | Rust | 2023 |
+| [wallabago](https://github.com/Strubbl/wallabago) | Go | 2026 |
+| [wallabag-api](https://github.com/caspermeijn/wallabag-api) | Rust | 2024 |
 
 ## Hosted Servers
 
