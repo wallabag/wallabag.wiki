@@ -5,7 +5,6 @@ Here are (almost) all the resources around the wallabag ecosystem. Contact us if
 ### Smartphones applications
 
 - Android: [Google Play](https://play.google.com/store/apps/details?id=fr.gaulupeau.apps.InThePoche) or [F-Droid](https://f-droid.org/de/packages/fr.gaulupeau.apps.InThePoche/)
-- iOS: https://apps.apple.com/app/wallabag-2-official/id1170800946
 
 ### Browsers addons
 
@@ -40,6 +39,7 @@ Some softwares which are compatible with wallabag:
 - wallabag.el: emacs wallabag client - A Read It Later/Web Archiving Solution in Emacs. https://github.com/chenyanming/wallabag.el
 - wallabag-cli: a command line client for the self hosted read-it-later app [wallabag](https://www.wallabag.org/). Unlike to other services, wallabag is free and open source. https://github.com/Nepochal/wallabag-cli
 - walgot: a TUI client for wallabag written in golang [https://sr.ht/~bacardi55/walgot/](https://sr.ht/~bacardi55/walgot/)
+- Wallabag Reader for iOS: https://apps.apple.com/us/app/wallabag-reader/id1170800946
 
 ## Integrations with 3rd tools
 
