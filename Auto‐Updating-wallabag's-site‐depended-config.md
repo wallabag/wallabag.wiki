@@ -80,4 +80,4 @@ At the moment config files under `app/config/` are not persistent. You should do
 
 ### Dockerized wallabag
 
-Someone with docker skills, please add some helpful things here, like how to bring the git folder into the container, edit the config or how to clear wallabag's cache.
+You'll find the guide here: [[Auto‐Updating site-config with Docker]]
