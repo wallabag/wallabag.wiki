@@ -52,6 +52,7 @@ Some softwares which are compatible with wallabag:
 - wallabag_import_pocket_tags: commandline utility to copy tags from an export of Pocket articles to your Wallabag articles https://github.com/pbarry/wallabag_import_pocket_tags
 - wallabag plugin for shaarli (a bookmarks manager): https://github.com/shaarli/Shaarli/blob/master/plugins/wallabag/README.md
 - Obsidian wallabag plugin: this plugin for [Obsidian](https://obsidian.md/) allows you to sync wallabag items into Obsidian notes in various ways. https://github.com/quantumgardener/obsidian-wallabag _⚠️ Abandoned_
+- wallabag Sync: Obsidian plugin to sync articles, tags, authors and annotations from your wallabag server into notes. Written by an AI agent. https://github.com/agentoprimus/obsidian-wallabag-sync
 
 ## Misc
 
